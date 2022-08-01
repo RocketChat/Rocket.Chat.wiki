@@ -14,3 +14,23 @@ Pull requests in rocket.chat are automatically merged as soon as they meet certa
 
 ![image](https://user-images.githubusercontent.com/5263975/182193873-bbfea43d-cc8a-4442-92dd-1e8d6ecf34f8.png)
 
+
+## Rule number 1
+### Start your work on draf.
+
+At rocket.chat we have several automations that notify teams when there is a new review pending.
+
+If you open a pull request "read to review" the team will be notified. The team will look at your PR with CI issues, description issues, or even missing changes, they will then ignore it because it looks like an incomplete work and your PR lost its momentum, and went to a potential forgotten queue.
+
+So the suggestion on how to deal is
+Create pull request in draft
+do everything you need to do
+Create tests for the proposed problem
+Ask a colleague, check if it looks minimally good
+Ask a colleague to test if the solution does what it needs
+Adjust the PR title
+Make sure the description is good
+Put all related issues in the description
+Ensure all CI tests and checks are passing
+
+Then, only now, finally, you should move your pr from `Draft` to `Ready to review`
