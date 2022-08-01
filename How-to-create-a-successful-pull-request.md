@@ -36,6 +36,27 @@ Ensure all CI tests and checks are passing
 Then, only now, finally, you should move your pr from `Draft` to `Ready to review`
 
 
-## Rule number 2: 
+## Rule number 2
 ### MILESTONES!
 **This is a rule that doesn't apply to community members**. As soon as you start working on a task you know when it should be released. Whether it is a correction, an improvement or a chore. So to ensure that your precious work will be released at the right time, put the milestone. This helps when making the release, enabling the releasers to monitor PRS that are still pending.
+
+
+## Rule number 3
+
+### The title matters
+
+Here at rocket.chat we decided to make a changelog focused on the person who manages rocket.chat, not necessarily the developer.
+
+So we created some rules (similar to conventional commits) to help organize the changelog generation
+
+- `Regression: Your title here...`
+The term regression is used a little differently here on rocket.chat
+Regression means a bug introduced in the development period, which is being fixed before being released. No one has ever seen this problem in production, as it never existed in production. This is a regression. **This pull request and its description will be omitted from the release.**
+- `Chore: Your title here`
+Things that don't matter to the customer/end user. Like: CI tweaks, rewrites that don't change behavior, Testing
+- `[NEW] Your title here...`
+This one applies to new stuff, which will be released in the future, NEVER expect a new one to make it into previous releases
+- `[IMPROVE] Your title here...`
+Similar to `NEW`, but it is about improvements in the features that already exist
+- `[BREAK] Your title here...` 
+This is not something you see every day, but it needs to be remembered. When we decide to change some functionality, or remove some functionality, it can affect the customer's life and he needs to know. Be careful, as this PR will be waiting for a MAJOR release, this may take some time.
