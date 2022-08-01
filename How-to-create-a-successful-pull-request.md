@@ -34,3 +34,8 @@ Put all related issues in the description
 Ensure all CI tests and checks are passing
 
 Then, only now, finally, you should move your pr from `Draft` to `Ready to review`
+
+
+## Rule number 2: 
+### MILESTONES!
+**This is a rule that doesn't apply to community members**. As soon as you start working on a task you know when it should be released. Whether it is a correction, an improvement or a chore. So to ensure that your precious work will be released at the right time, put the milestone. This helps when making the release, enabling the releasers to monitor PRS that are still pending.
