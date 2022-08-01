@@ -1,4 +1,4 @@
-## Things you need to know first:
+## Things you need to know first
 Pull requests in rocket.chat are automatically merged as soon as they meet certain requirements:
 
 - At least one approver (and from all codeowners)
@@ -16,7 +16,7 @@ Pull requests in rocket.chat are automatically merged as soon as they meet certa
 
 
 ## Rule 1
-### Start your work as draft
+Start your work as draft
 
 At rocket.chat we have several automations that notify teams when there is a new review pending.
 
@@ -37,13 +37,12 @@ Then, only now, finally, you should move your pr from `Draft` to `Ready to revie
 
 
 ## Rule 2
-### MILESTONES!
+MILESTONES!
 **This is a rule that doesn't apply to community members**. As soon as you start working on a task you know when it should be released. Whether it is a correction, an improvement or a chore. So to ensure that your precious work will be released at the right time, put the milestone. This helps when making the release, enabling the releasers to monitor PRS that are still pending.
 
 
 ## Rule 3
-
-### The title matters
+The title matters
 
 Here at rocket.chat we decided to make a changelog focused on the person who manages rocket.chat, not necessarily the developer.
 
@@ -62,13 +61,13 @@ Similar to `NEW`, but it is about improvements in the features that already exis
 This is not something you see every day, but it needs to be remembered. When we decide to change some functionality, or remove some functionality, it can affect the customer's life and he needs to know. Be careful, as this PR will be waiting for a MAJOR release, this may take some time.
 
 ## Rule 4
-### Testing
+Testing
 
 It's very likely that when you make a change you also test the effects of that change, and that's great!
 However, it is a good practice that we create automated tests for those changes. So if you want to avoid extra work and review requests, create automated tests (e2e and unit).
 
 ## Rule 5
-### Ownership
+Ownership
 **This is a rule may not apply to community members.**
 You are responsible for your PR.
 Request changes? questions? conflicts? deadlines? and even reviews! you are responsible for managing all of those. Remember that in a company other developers are doing other task, no one else should be more concerned about this delivery other than you, so create a routine and keep your PRs always sharp. Another thing is deadlines, don't expect your pull request with 10000 files changes to be reviewed at the last minute, as soon as you mark it as done, ensure a comfortable deadline so that others can do their work correctly (QA+review).
