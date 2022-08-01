@@ -66,3 +66,9 @@ This is not something you see every day, but it needs to be remembered. When we 
 
 It's very likely that when you make a change you also test the effects of that change, and that's great!
 However, it is a good practice that we create automated tests for those changes. So if you want to avoid extra work and review requests, create automated tests (e2e and unit).
+
+## Rule 5
+### Ownership
+**This is a rule may does not apply to community members.**
+You are responsible for your PR.
+Request changes? questions? conflicts? deadlines? and even reviews! you are responsible for managing all of those. Remember that in a company other developers are doing other task, no one else should be more concerned about this delivery other than you, so create a routine and keep your PRs always sharp. Another thing is deadlines, don't expect your pull request with 10000 files changes to be reviewed at the last minute, as soon as you mark it as done, ensure a comfortable deadline so that others can do their work correctly (QA+review).
