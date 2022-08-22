@@ -2,6 +2,19 @@
 
 This page contains a set of tips and tricks to help the contributor write End-to-End tests using [Playwright](https://playwright.dev/docs/intro)
 
+
+## Recommended selector usage 
+
+Speaking specifically of e2e tests, we understand that we want to test exactly what the user sees or accesses.
+
+User doesn't understand html classes or attributes.
+
+In this way, we concluded that the best way to find the elements is through the `role` selectors https://playwright.dev/docs/selectors#role-selector
+
+That way we go straight to the point, and we guarantee that not only the tests have access to the elements, but that users will most likely have the same type of access.
+
+of course, sometimes in special cases it will not be possible to identify some elements without the help of a context, for that we suggest the use of `data-qa-*` attributes
+
 ## QA data attributes selectors
 
 To capture an element inside a page/element/component is recommended to use `data-attributes` besides the normal DOM elements or capture by element position.
