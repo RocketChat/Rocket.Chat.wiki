@@ -38,7 +38,7 @@ The recommended `data-attributes` are:
 3. Don't forget to dismiss the changes before committing
 
 ```tsx
-import { PlaywrightTestConfig } from '@playwright/test';
+import type { PlaywrightTestConfig } from '@playwright/test';
 
 import * as constants from './tests/e2e/config/constants';
 
@@ -54,8 +54,9 @@ export default {
 		launchOptions: {
 			// force GPU hardware acceleration
 			// (even in headless mode)
-			args: ['--use-gl=egl', '--auto-open-devtools-for-tabs'],
+			args: ['--use-gl=egl', '--auto-open-devtools-for-tabs', '--use-fake-ui-for-media-stream'],
 		},
+		permissions: ['microphone'],
 	},
 	outputDir: 'tests/e2e/.playwright',
 	reporter: process.env.CI ? 'github' : 'list',
