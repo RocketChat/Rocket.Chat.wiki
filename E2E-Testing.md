@@ -128,7 +128,3 @@ OR
 To run locally you can run the following command: 
 
 `IS_EE=true yarn test:e2e` 
-
-You can also run a specific test by providing the file name after the command, check other [CLI parameters here](https://playwright.dev/docs/test-cli): 
-
-`IS_EE=true yarn test:e2e engagement-dashboard.spec.ts`
