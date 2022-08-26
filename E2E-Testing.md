@@ -2,18 +2,34 @@
 
 This page contains a set of tips and tricks to help the contributor write End-to-End tests using [Playwright](https://playwright.dev/docs/intro)
 
+## Running tests locally
+Your server needs to be up and going with `TEST_MODE=true` env to be able to run the e2e tests locally. 
+
+`TEST_MODE=true yarn dev`
+
+To run the tests locally you can run the following command: 
+
+`yarn test:e2e` 
+
+You can also run a specific test by providing the file name after the command, check other [CLI parameters here](https://playwright.dev/docs/test-cli): 
+
+`yarn test:e2e engagement-dashboard.spec.ts`
+
+OR 
+
+You can also run the tests using the [Playwright VS Code extension from the marketplace](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright), check the usage reference [here](https://playwright.dev/docs/getting-started-vscode)
 
 ## Recommended selector usage 
 
 Speaking specifically of e2e tests, we understand that we want to test exactly what the user sees or accesses.
 
-User doesn't understand html classes or attributes.
+The user doesn't understand HTML classes or attributes.
 
 In this way, we concluded that the best way to find the elements is through the `role` selectors https://playwright.dev/docs/selectors#role-selector
 
 That way we go straight to the point, and we guarantee that not only the tests have access to the elements, but that users will most likely have the same type of access.
 
-of course, sometimes in special cases it will not be possible to identify some elements without the help of a context, for that we suggest the use of `data-qa-*` attributes
+of course, sometimes in special cases, it will not be possible to identify some elements without the help of a context, for that we suggest the use of `data-qa-*` attributes
 
 ## QA data attributes selectors
 
@@ -101,8 +117,18 @@ export default {
     
 To develop some tests just for enterprise edition features, it is necessary to add the license manually and run the desired Enterprise Edition Features tests locally. 
     
-To succeed at the GitHub CI  you can add a conditional `skip` verifying if it has an enterprise edition license, using the constant `IS_EE`, if it has not an Enterprise Edition license the tests below this condition will be skipped
+To succeed at the GitHub CI  you can add a conditional `skip` verifying if it has an enterprise edition license, using the constant `IS_EE`, if it has not had an Enterprise Edition license the tests below this condition will be skipped
     
 **`test.skip(!IS_EE, 'Enterprise Only');`**
     
 The Enterprise Edition license is applied at the **test-ee** RUN
+
+OR 
+
+To run locally you can run the following command: 
+
+`IS_EE=true yarn test:e2e` 
+
+You can also run a specific test by providing the file name after the command, check other [CLI parameters here](https://playwright.dev/docs/test-cli): 
+
+`IS_EE=true yarn test:e2e engagement-dashboard.spec.ts`
