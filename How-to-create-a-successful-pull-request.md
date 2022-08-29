@@ -66,15 +66,3 @@ However, it is a good practice that we create automated tests for those changes.
 **This is a rule may not apply to community members.**
 You are responsible for your PR.
 Request changes? questions? conflicts? deadlines? and even reviews! you are responsible for managing all of those. Remember that in a company other developers are doing other task, no one else should be more concerned about this delivery other than you, so create a routine and keep your PRs always sharp. Another thing is deadlines, don't expect your pull request with 10000 files changes to be reviewed at the last minute, as soon as you mark it as done, ensure a comfortable deadline so that others can do their work correctly (QA+review).
-
-## Additional notes:
-
-### PR's that depend on external packages (explicitly anything inside fuselage monorepo)
-We maintain `@rocket.chat/fuselage-*` packages within the `@next` version. This means that a PR in the fuselage monorepo will get a new release version after it's merged for a while. This new version release can be assured in the `Actions` tab in the repository. There you will find an action with the PR's number that handles the release. Additionaly you can check the latest `next` version in the [NPM Website](https://www.npmjs.com/).
-
-To make sure your just-merged fuselage PR is installed, run the following:
-- `yarn up @rocket.chat/<PACKAGE_NAME>@next` -- <PACKAGE_NAME> being substituted by the name of the package you just updated.
-
-You must do this to every package you want to update to the `next` version. Once this command finishes running, if everything goes accordingly, you might notice your `yarn.lock` file has updated. This update should be commited, so next time someone else runs `yarn`, the correct, updated package will be installed.
-
-**This is specially true if your PR needs QA. The QA environment won't update packages properly if the `yarn.lock` changes aren't commited**
