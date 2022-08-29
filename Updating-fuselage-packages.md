@@ -1,3 +1,4 @@
+## Update `yarn.lock`
 We maintain `@rocket.chat/fuselage-*` packages within the `@next` version. This means that a PR in the fuselage monorepo will get a new release version after it's merged for a while. This new version release can be assured in the `Actions` tab in the repository. There you will find an action with the PR's number that handles the release. Additionaly you can check the latest `next` version in the [NPM Website](https://www.npmjs.com/).
 
 To make sure your just-merged fuselage PR is installed, run the following:
