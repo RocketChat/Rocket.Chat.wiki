@@ -16,10 +16,10 @@ If you want to updated them all, just run this command:
 yarn up @rocket.chat/emitter@next @rocket.chat/fuselage-polyfills@next @rocket.chat/fuselage-toastbar@next @rocket.chat/fuselage-tokens@next @rocket.chat/fuselage-ui-kit@next @rocket.chat/css-in-js@next @rocket.chat/styled@next @rocket.chat/fuselage@next @rocket.chat/fuselage-hooks@next @rocket.chat/icons@next @rocket.chat/logo@next @rocket.chat/memo@next @rocket.chat/message-parser@next @rocket.chat/onboarding-ui@next @rocket.chat/string-helpers@next @rocket.chat/ui-kit@next @rocket.chat/layout@next
 ```
 
-> 🚨 After running the `yarn up` command, discard the changes made on `package/livechat` because this package it's is not prepared yet to receive libraries updates
+> ⚠️  After running the `yarn up` command, discard the changes made on `package/livechat` because this package it's is not prepared yet to receive libraries updates
 
 Once this command finishes running, if everything goes accordingly, you might notice your `yarn.lock` file has been updated. This update should be committed, so next time someone else runs `yarn`, the correct, updated package will be installed.
 
-> 🚨 **This is especially true if your PR needs QA. The QA environment won't update packages properly if the `yarn.lock` changes aren't committed**
+> ⚠️ **This is especially true if your PR needs QA. The QA environment won't update packages properly if the `yarn.lock` changes aren't committed**
 > For every [RocketChat/fuselage](https://github.com/RocketChat/fuselage) change that needs a QA, it's necessary to create a Pull Request in [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat/) running the `yarn up` commands presented.
 
