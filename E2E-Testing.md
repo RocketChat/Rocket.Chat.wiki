@@ -102,7 +102,7 @@ export default {
 
 3. Extract the downloaded ZIP file
 4. Inside the extracted file you will find all the failed tests with a folder called ***trace.zip*** 
-5. Go to a Terminal and run the commando `npx playwright show-trace`
+5. Go to a Terminal and run the command `npx playwright show-trace` or open the website [Trace Playwright](https://trace.playwright.dev)
 6. A Playwright Window will open and you can drag the ***trace.zip*** folder inside the window
    
  <img width="1196" alt="image" src="https://user-images.githubusercontent.com/20212776/183434189-cb34a90c-e6e6-46b1-b154-01372a37eaa1.png">
